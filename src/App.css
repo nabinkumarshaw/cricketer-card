@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card{
+    height: auto;
+    width: 250px;   
+    border:1px solid black;
+    margin:10px;
+    
+}
+
+.screen {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.top{
+    padding-top: 5px;
+    display:flex;
+    justify-content:space-between;
+    padding: 10px 10px;
+}
+.top button{
+    padding:6px 10px;
+    border-radius:20px;
+    border:none;
+    background-color: greenyellow;
+    color: white;
+    cursor:pointer;
+}
+.image img{
+    height:100px;
+    width:100px;
+    border-radius:50%;
+    object-fit: cover;
+    margin-left: 33%;
+    margin-top: -6%;
+}
+.middle h2{
+    text-align: center;
+    margin-top: 8px;
+}
+.middle h5{
+    text-align: center;
+    margin-top: 5px;
+    color: gray;
+}
+.demo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.button-grp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 4px;
+}
+
+.button-grp button{
+    padding:6px 10px;
+    border-radius:20px;
+    border:none;
+    background-color: greenyellow;
+    color: white;
+    cursor:pointer;
+}
+
+.middle p{
+    text-align: center;
+    margin-top: 8px;
+    color: gray;
+}
+.demo p{
+    color: blueviolet;
+}
+.bottom{
+    padding-top: 10px ;
+}
+.bottom button{
+    width: 100%;
+    padding: 10px 10px;
+    border:none;
+    
+    cursor:pointer;
+    font-size: 16px;
+}
+
+.bottom button:hover{
+    background-color: greenyellow;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
